@@ -9,3 +9,5 @@ That has the states and their labels grouped in the SVG, and has css classes and
 [CISA Regions Map](https://www.cisa.gov/about/regions)
 
 [Census Regions](https://commons.wikimedia.org/wiki/File:Census_Regions_and_Division_of_the_United_States.svg)
+
+[SVG Patterns](https://pattern.monster/)
